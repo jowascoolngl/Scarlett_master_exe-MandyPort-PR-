@@ -12,11 +12,6 @@ XBOX LINK EXE - https://drive.google.com/drive/folders/1e2M9ESmKaUQz2n0f5-SPcl9V
 
 
 
-<h1 align="center">
-  <br>
-  <a>
-  <img src="assets/logo.svg" alt="Leonida Continued" width="200">
-</a>
 
   <br>
   <b>Leonida Continued</b>
